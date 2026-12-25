@@ -1,15 +1,15 @@
 
-/2D NewPlatformer/[Ll]ibrary/
-/2D NewPlatformer/[Tt]emp/
-/2D NewPlatformer/[Oo]bj/
-/2D NewPlatformer/[Bb]uild/
-/2D NewPlatformer/[Bb]uilds/
-/2D NewPlatformer/[Ll]ogs/
-/2D NewPlatformer/[Uu]ser[Ss]ettings/
-/2D NewPlatformer/[Mm]emoryCaptures/
-/2D NewPlatformer/[Rr]ecordings/
-# /2D NewPlatformer/[Aa]ssets/AssetStoreTools*
-/2D NewPlatformer/[Aa]ssets/Plugins/Editor/JetBrains*
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+# [Aa]ssets/AssetStoreTools*
+[Aa]ssets/Plugins/Editor/JetBrains*
 .vs/
 .gradle/
 .consulo/
@@ -36,9 +36,9 @@
 *.unitypackage
 *.app
 crashlytics-build.properties
-/2D NewPlatformer/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/*/*.bin*
-/2D NewPlatformer/[Aa]ssets/[Ss]treamingAssets/aa.meta
-/2D NewPlatformer/[Aa]ssets/[Ss]treamingAssets/aa/*
-2D NewPlatformer/Library/ArtifactDB
-2D NewPlatformer/Library/ArtifactDB
-/2D NewPlatformer/Library
+[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/*/*.bin*
+[Aa]ssets/[Ss]treamingAssets/aa.meta
+[Aa]ssets/[Ss]treamingAssets/aa/*
+Library/ArtifactDB
+Library/ArtifactDB
+Library
